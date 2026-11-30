@@ -4,7 +4,8 @@ A developer reference and installable Agent Skill for keyboard input on the Linu
 
 - [Keyboard map](skills/cardputer-zero-keyboard/references/keymap.md) covers all 46 keys, `SYM`, `Shift`, `Fn`, `Ctrl`, `Alt`, Linux event codes, and native shortcuts.
 - [Integration guide](skills/cardputer-zero-keyboard/references/integration.md) covers menus, text fields, games, and input diagnostics. The [gamepad presets](skills/cardputer-zero-keyboard/references/integration.md#gameplay) include the built-in Tank layout and optional WASD.
-- [Cardputer ADV reference and Arduino examples](cardputer-keyboard-reference/README.md) cover the older ESP32-based model. [Original ADV repository](https://github.com/RetroBreeze/cardputer-keyboard-reference/tree/9aaeb1eb6c42fc1556eeccbe070ded9a4989e08c)
+
+For Cardputer ADV, see the [Cardputer ADV keyboard reference](https://github.com/RetroBreeze/cardputer-keyboard-reference).
 
 For Zero menus and games, use bare `F` ↑, `X` ↓, `Z` ←, and `C` →. With a text field focused, those keys type normally and `Fn` arrows move the caret. Use the input backend's translated text to preserve `SYM` punctuation. Keep native shortcuts such as `Fn+S/D` for volume and `Fn+U/I` for brightness working while the app has focus. [M5Stack key guide](https://cardputer.cc/#/documents/cp0-keys)
 

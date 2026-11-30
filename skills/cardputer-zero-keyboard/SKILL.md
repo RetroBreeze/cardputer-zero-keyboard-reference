@@ -5,7 +5,7 @@ description: Implement, port, review, or debug keyboard input for M5Stack Cardpu
 
 # Cardputer Zero keyboard
 
-1. Confirm the board and input backend from the project's build files, dependencies, and input entry point. Cardputer Zero uses Linux. `M5Cardputer.h`, `M5Cardputer.update()`, and `keysState()` identify the Arduino Cardputer/ADV path. When porting, use the Zero project's input backend.
+1. Confirm the board and input backend from the project's build files, dependencies, and input entry point. Cardputer Zero uses Linux. `M5Cardputer.h`, `M5Cardputer.update()`, and `keysState()` identify an ESP32 Arduino input path. When porting, use the Zero project's input backend.
 2. Find whether the affected screen is navigation, text entry, or gameplay. Check the target's installed headers or pinned source before choosing APIs. Use these search terms to locate the relevant code.
 
    | Search for | Inspect |
